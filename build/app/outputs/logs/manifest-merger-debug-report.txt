@@ -1,0 +1,401 @@
+-- Merging decision tree log ---
+application
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:6:5-52:19
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+MERGED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/de2538e21421f99332f157f079f250f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/de2538e21421f99332f157f079f250f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:name
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml
+manifest
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+MERGED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+MERGED from [:shared_preferences_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:audio_service] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/audio_service/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-15:12
+MERGED from [:just_audio] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/just_audio/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:audio_session] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/audio_session/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:flutter_plugin_android_lifecycle] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/flutter_plugin_android_lifecycle/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:path_provider_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:sqflite_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/sqflite_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media:media:1.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/fa7020e8bd396c19f7776251f81862a7/transformed/media-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-extractor:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/24f82a7f47c35efc5a5bc5a90719ad2a/transformed/media3-extractor-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/22ac866be0520b0d1755abbecbe2dca4/transformed/media3-container-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9a5a5bb4cf48e3d60d05871943e7dd59/transformed/media3-datasource-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/b841aa2b852c2d4dda5c6208e1e43a8b/transformed/media3-decoder-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8eb9412336a7ba231381d2b798337639/transformed/media3-database-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/36a773aa6920ec5e0d5a8e09a6313967/transformed/media3-common-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer-dash:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/62ab920e41344a97a1fc39da72a714ab/transformed/media3-exoplayer-dash-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer-hls:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/689c11affa7bbb4a98a0c5f0f7a247ac/transformed/media3-exoplayer-hls-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer-smoothstreaming:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e839d11861a0cdd8b25c5119559e60d5/transformed/media3-exoplayer-smoothstreaming-1.4.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/84a87a1ee7e6055223e9951a65f01663/transformed/media3-exoplayer-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e453ab2ab09b1dbdb34981b99abb1609/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3ad7c082b6993e7cf96ee2dfc65734ae/transformed/recyclerview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3b2e7dbc1c9649720238ce2d8be66e3a/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/77d6c92bd3619f43b344f0507aae181c/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.window:window-java:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e2932cf3d91023162a8cdfa2dcf1f76c/transformed/window-java-1.2.0/AndroidManifest.xml:17:1-21:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/cecdeea01811e6510fe504e8d8b223be/transformed/appcompat-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/2df7c5800620b2b98cceb17ac9c2d626/transformed/fragment-ktx-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c2f4c440c28c7d5d66bb7c58d11f0d43/transformed/fragment-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3932a0871dfeb84237a89241cd34d939/transformed/activity-ktx-1.8.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d5d0873a7d265ac9b0b06767744b30c5/transformed/activity-1.8.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9eb4bc5c2400e1ca0e00ace5a0486605/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/f0eceb93aaed48bb0082d3e52dbbe2f8/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/854d54cbf4db9957be8acaec3c969acb/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9b9c1dee1a30fd335c0e4ad512d0af38/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/970295280492e0cde80f98339cbcb4d2/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/b4bed6614f002a38ca885c7e0d6dfb73/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/2c0de2f25ba9bd59afd69ff1adaed593/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/33824d0251ad9cbec30b1feb42274b1b/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/11e594cead6c100bbed6bc12f20ff55b/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/0be4158a331c8733cf2edc47ad4e8548/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a5e528587712dfc13cc93c9dee472dc0/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/71d2277c2f08aca82cc07181648afc41/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6bff8a9340f7fb33bcc997a2303b2f88/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/00e702d87c30514b8ba0a526198e17b1/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/ff3d0a1a5f84bf54c5cfdf02e433ce99/transformed/appcompat-resources-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/253953196f66c976b4e16d91db56fbd0/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/7d77eea0cad3ef1550073f68eb3d5f59/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c98833fbb3cb8785d3ca36101e8a4e11/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c1033bb69fd31ec3d0a1be4eb751e43f/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/41108883e562d6b86ae35f122a9d1c28/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d95c6e39987c2067bbb09d5927080708/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/29513127da56acc2c2830afcb9eec9b8/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6e83bfbc2deffd325d3a12262736605b/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d32b289817c9f67c5e7fa2d1d3f10943/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8a9f5c8b4084d386807877ae72711037/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d5d2f0b066ec36bb51f8aaa5f91de509/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/de2538e21421f99332f157f079f250f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/mrmackaniel/.gradle/caches/8.14/transforms/831a25566e63f8b75757feba594603b1/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/bbb96755435c7b4ca9e7269a1c3704c8/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/978433b949251273b3b1affc376eee5e/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9c60e726c88cdb8e680519d9622803da/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/96f7a2a90c4c765389ba872aa91b5855/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/315a721c722b10874e7bff245a5697ff/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/112d7b30776f66fa9db3a303b74c86dc/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/5380c068077640f7ae6ebbff7bb0db47/transformed/core-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8019ffa5dd609ff22e1c7f4f1c8a9e35/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c7e73c69fbd1a69d49578077ed0d87f3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1f4e4d64ad93d4891bf26932d1e1da72/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6bc81553688e0732a1e8f8400c62dccc/transformed/relinker-1.4.5/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:2:5-66
+MERGED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:2:5-66
+MERGED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:2:5-66
+	android:name
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:2:22-64
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:3:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:4:5-76
+	android:name
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:5:5-91
+	android:name
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:5:22-89
+queries
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:58:5-63:15
+MERGED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-13:15
+MERGED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-13:15
+intent#action:name:android.intent.action.PROCESS_TEXT+data:mimeType:text/plain
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:59:9-62:18
+action#android.intent.action.PROCESS_TEXT
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:60:13-72
+	android:name
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:60:21-70
+data
+ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:61:13-50
+	android:mimeType
+		ADDED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/main/AndroidManifest.xml:61:19-48
+uses-sdk
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+MERGED from [:shared_preferences_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:audio_service] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/audio_service/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:audio_service] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/audio_service/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:just_audio] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/just_audio/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:just_audio] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/just_audio/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:audio_session] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/audio_session/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:audio_session] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/audio_session/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_plugin_android_lifecycle] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/flutter_plugin_android_lifecycle/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_plugin_android_lifecycle] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/flutter_plugin_android_lifecycle/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:sqflite_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/sqflite_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:sqflite_android] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/sqflite_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/fa7020e8bd396c19f7776251f81862a7/transformed/media-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/fa7020e8bd396c19f7776251f81862a7/transformed/media-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-extractor:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/24f82a7f47c35efc5a5bc5a90719ad2a/transformed/media3-extractor-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/24f82a7f47c35efc5a5bc5a90719ad2a/transformed/media3-extractor-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/22ac866be0520b0d1755abbecbe2dca4/transformed/media3-container-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/22ac866be0520b0d1755abbecbe2dca4/transformed/media3-container-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9a5a5bb4cf48e3d60d05871943e7dd59/transformed/media3-datasource-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9a5a5bb4cf48e3d60d05871943e7dd59/transformed/media3-datasource-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/b841aa2b852c2d4dda5c6208e1e43a8b/transformed/media3-decoder-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/b841aa2b852c2d4dda5c6208e1e43a8b/transformed/media3-decoder-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8eb9412336a7ba231381d2b798337639/transformed/media3-database-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8eb9412336a7ba231381d2b798337639/transformed/media3-database-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/36a773aa6920ec5e0d5a8e09a6313967/transformed/media3-common-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/36a773aa6920ec5e0d5a8e09a6313967/transformed/media3-common-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-dash:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/62ab920e41344a97a1fc39da72a714ab/transformed/media3-exoplayer-dash-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-dash:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/62ab920e41344a97a1fc39da72a714ab/transformed/media3-exoplayer-dash-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-hls:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/689c11affa7bbb4a98a0c5f0f7a247ac/transformed/media3-exoplayer-hls-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-hls:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/689c11affa7bbb4a98a0c5f0f7a247ac/transformed/media3-exoplayer-hls-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-smoothstreaming:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e839d11861a0cdd8b25c5119559e60d5/transformed/media3-exoplayer-smoothstreaming-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-smoothstreaming:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e839d11861a0cdd8b25c5119559e60d5/transformed/media3-exoplayer-smoothstreaming-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/84a87a1ee7e6055223e9951a65f01663/transformed/media3-exoplayer-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/84a87a1ee7e6055223e9951a65f01663/transformed/media3-exoplayer-1.4.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.preference:preference:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e453ab2ab09b1dbdb34981b99abb1609/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e453ab2ab09b1dbdb34981b99abb1609/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3ad7c082b6993e7cf96ee2dfc65734ae/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3ad7c082b6993e7cf96ee2dfc65734ae/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3b2e7dbc1c9649720238ce2d8be66e3a/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3b2e7dbc1c9649720238ce2d8be66e3a/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/77d6c92bd3619f43b344f0507aae181c/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/77d6c92bd3619f43b344f0507aae181c/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e2932cf3d91023162a8cdfa2dcf1f76c/transformed/window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e2932cf3d91023162a8cdfa2dcf1f76c/transformed/window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/cecdeea01811e6510fe504e8d8b223be/transformed/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/cecdeea01811e6510fe504e8d8b223be/transformed/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/2df7c5800620b2b98cceb17ac9c2d626/transformed/fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/2df7c5800620b2b98cceb17ac9c2d626/transformed/fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c2f4c440c28c7d5d66bb7c58d11f0d43/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c2f4c440c28c7d5d66bb7c58d11f0d43/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3932a0871dfeb84237a89241cd34d939/transformed/activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/3932a0871dfeb84237a89241cd34d939/transformed/activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d5d0873a7d265ac9b0b06767744b30c5/transformed/activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d5d0873a7d265ac9b0b06767744b30c5/transformed/activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9eb4bc5c2400e1ca0e00ace5a0486605/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9eb4bc5c2400e1ca0e00ace5a0486605/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/f0eceb93aaed48bb0082d3e52dbbe2f8/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/f0eceb93aaed48bb0082d3e52dbbe2f8/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/854d54cbf4db9957be8acaec3c969acb/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/854d54cbf4db9957be8acaec3c969acb/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9b9c1dee1a30fd335c0e4ad512d0af38/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9b9c1dee1a30fd335c0e4ad512d0af38/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/970295280492e0cde80f98339cbcb4d2/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/970295280492e0cde80f98339cbcb4d2/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/b4bed6614f002a38ca885c7e0d6dfb73/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/b4bed6614f002a38ca885c7e0d6dfb73/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/2c0de2f25ba9bd59afd69ff1adaed593/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/2c0de2f25ba9bd59afd69ff1adaed593/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/33824d0251ad9cbec30b1feb42274b1b/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/33824d0251ad9cbec30b1feb42274b1b/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/11e594cead6c100bbed6bc12f20ff55b/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/11e594cead6c100bbed6bc12f20ff55b/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/0be4158a331c8733cf2edc47ad4e8548/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/0be4158a331c8733cf2edc47ad4e8548/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a5e528587712dfc13cc93c9dee472dc0/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a5e528587712dfc13cc93c9dee472dc0/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/71d2277c2f08aca82cc07181648afc41/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/71d2277c2f08aca82cc07181648afc41/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6bff8a9340f7fb33bcc997a2303b2f88/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6bff8a9340f7fb33bcc997a2303b2f88/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/00e702d87c30514b8ba0a526198e17b1/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/00e702d87c30514b8ba0a526198e17b1/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/ff3d0a1a5f84bf54c5cfdf02e433ce99/transformed/appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/ff3d0a1a5f84bf54c5cfdf02e433ce99/transformed/appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/253953196f66c976b4e16d91db56fbd0/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/253953196f66c976b4e16d91db56fbd0/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/7d77eea0cad3ef1550073f68eb3d5f59/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/7d77eea0cad3ef1550073f68eb3d5f59/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c98833fbb3cb8785d3ca36101e8a4e11/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c98833fbb3cb8785d3ca36101e8a4e11/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c1033bb69fd31ec3d0a1be4eb751e43f/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c1033bb69fd31ec3d0a1be4eb751e43f/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/41108883e562d6b86ae35f122a9d1c28/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/41108883e562d6b86ae35f122a9d1c28/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d95c6e39987c2067bbb09d5927080708/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d95c6e39987c2067bbb09d5927080708/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/29513127da56acc2c2830afcb9eec9b8/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/29513127da56acc2c2830afcb9eec9b8/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6e83bfbc2deffd325d3a12262736605b/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6e83bfbc2deffd325d3a12262736605b/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d32b289817c9f67c5e7fa2d1d3f10943/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d32b289817c9f67c5e7fa2d1d3f10943/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8a9f5c8b4084d386807877ae72711037/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8a9f5c8b4084d386807877ae72711037/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d5d2f0b066ec36bb51f8aaa5f91de509/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/d5d2f0b066ec36bb51f8aaa5f91de509/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/de2538e21421f99332f157f079f250f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/de2538e21421f99332f157f079f250f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/mrmackaniel/.gradle/caches/8.14/transforms/831a25566e63f8b75757feba594603b1/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/mrmackaniel/.gradle/caches/8.14/transforms/831a25566e63f8b75757feba594603b1/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/bbb96755435c7b4ca9e7269a1c3704c8/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/bbb96755435c7b4ca9e7269a1c3704c8/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/978433b949251273b3b1affc376eee5e/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/978433b949251273b3b1affc376eee5e/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9c60e726c88cdb8e680519d9622803da/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/9c60e726c88cdb8e680519d9622803da/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/96f7a2a90c4c765389ba872aa91b5855/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/mrmackaniel/.gradle/caches/8.14/transforms/96f7a2a90c4c765389ba872aa91b5855/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/315a721c722b10874e7bff245a5697ff/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/315a721c722b10874e7bff245a5697ff/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/112d7b30776f66fa9db3a303b74c86dc/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/112d7b30776f66fa9db3a303b74c86dc/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/5380c068077640f7ae6ebbff7bb0db47/transformed/core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/5380c068077640f7ae6ebbff7bb0db47/transformed/core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8019ffa5dd609ff22e1c7f4f1c8a9e35/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/8019ffa5dd609ff22e1c7f4f1c8a9e35/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c7e73c69fbd1a69d49578077ed0d87f3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/c7e73c69fbd1a69d49578077ed0d87f3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1f4e4d64ad93d4891bf26932d1e1da72/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1f4e4d64ad93d4891bf26932d1e1da72/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6bc81553688e0732a1e8f8400c62dccc/transformed/relinker-1.4.5/AndroidManifest.xml:5:5-43
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/mrmackaniel/.gradle/caches/8.14/transforms/6bc81553688e0732a1e8f8400c62dccc/transformed/relinker-1.4.5/AndroidManifest.xml:5:5-43
+	android:targetSdkVersion
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/android/app/src/debug/AndroidManifest.xml
+intent#action:name:android.intent.action.GET_CONTENT+data:mimeType:*/*
+ADDED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-12:18
+action#android.intent.action.GET_CONTENT
+ADDED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-72
+	android:name
+		ADDED from [:file_picker] /Users/mrmackaniel/Developer/Personal-Projects/PixelPod/flutter/build/file_picker/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:21-69
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.media3:media3-common:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/36a773aa6920ec5e0d5a8e09a6313967/transformed/media3-common-1.4.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/84a87a1ee7e6055223e9951a65f01663/transformed/media3-exoplayer-1.4.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/84a87a1ee7e6055223e9951a65f01663/transformed/media3-exoplayer-1.4.1/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [androidx.media3:media3-common:1.4.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/36a773aa6920ec5e0d5a8e09a6313967/transformed/media3-common-1.4.1/AndroidManifest.xml:22:22-76
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/97a4a0afd1eff863f903c5d71e20d425/transformed/window-1.2.0/AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/e918c75ac589968a98b421b53cd18364/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1c3386af357490189a17a0a69380f001/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/1a08a875f883138671700291fa452f3b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mrmackaniel/.gradle/caches/8.14/transforms/a24683979d2e5ccf5c0588f368003913/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
